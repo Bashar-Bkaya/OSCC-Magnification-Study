@@ -70,9 +70,14 @@ Confusion matrices and ROC curves will also be used for analysis.
 ```text
 OSCC-Magnification-Study/
 ├── data/
-├── src/
+│   └── raw/
 ├── notebooks/
-├── results/
+├── outputs/
+│   ├── dataset_audit/
+│   ├── figures/
+│   ├── metrics/
+│   └── models/
+├── paper/
 ├── requirements.txt
 ├── .gitignore
 └── README.md

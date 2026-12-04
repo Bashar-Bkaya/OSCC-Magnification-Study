@@ -1,0 +1,26 @@
+﻿# Raw Dataset & Images (Do not push to GitHub)
+data/raw/
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# Trained Model Weights
+*.pth
+*.pt
+*.h5
+
+# Python Virtual Environments & Cache
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
