@@ -1,5 +1,6 @@
 ﻿# Raw Dataset & Images (Do not push to GitHub)
 data/raw/
+data/quarantine_duplicates/
 *.zip
 *.jpg
 *.jpeg
